@@ -1,0 +1,6 @@
+company_id,metric_key,period,period_date,entity_type,entity_id,value
+demo_company,ar_balance,2026-02,2026-02-21,customer,1,410.0
+demo_company,ar_balance,2026-02,2026-02-21,customer,1,1155.0
+demo_company,ar_balance,2026-02,2026-02-21,customer,1,755.0
+demo_company,ar_balance,2026-02,2026-02-21,customer,1,627.0
+demo_company,ar_balance,2026-02,2026-02-21,customer,1,633.0

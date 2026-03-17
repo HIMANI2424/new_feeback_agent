@@ -1,0 +1,4 @@
+file,rows,cols
+journal_entries_tiny.csv,4,6
+bills_tiny.csv,2,6
+invoices_tiny.csv,1,6

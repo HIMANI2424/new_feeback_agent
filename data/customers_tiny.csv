@@ -1,0 +1,4 @@
+company_id,customer_id,created_at,status
+CLOUDCO,CUST-OLD,2023-01-01,active
+CLOUDCO,CUST-NEW,2024-01-02,active
+CLOUDCO,CUST-DORMANT,2022-01-01,inactive

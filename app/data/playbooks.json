@@ -1,0 +1,113 @@
+{
+    "playbooks": [
+        {
+            "playbook_id": "rev_customer_drop_invoice",
+            "trigger": {
+                "rule_id": "REVCUSTOMERDROP",
+                "domain": "revenue",
+                "driver_dimension": "invoice"
+            },
+            "impact_category": "Revenue Protection",
+            "summary": "Customer revenue dropped below baseline, driven by declining invoice amounts.",
+            "recommended_actions": [
+                {
+                    "action": "Investigate underlying reasons for reduced invoice quantities or unit volumes.",
+                    "owner_role": "Account Manager",
+                    "suggested_timeline_days": 3,
+                    "priority": "High"
+                },
+                {
+                    "action": "Review engagement strategy and schedule a direct customer touchpoint.",
+                    "owner_role": "VP of Sales",
+                    "suggested_timeline_days": 14,
+                    "priority": "Medium"
+                }
+            ]
+        },
+        {
+            "playbook_id": "vendor_spike_cost_increase",
+            "trigger": {
+                "rule_id": "VENDORSPENDSPIKE",
+                "domain": "expense",
+                "driver_dimension": "vendor"
+            },
+            "impact_category": "Margin Defense",
+            "summary": "Vendor spend increased above baseline, driven by higher unit costs from a primary vendor.",
+            "recommended_actions": [
+                {
+                    "action": "Review vendor contract pricing terms and validate invoice rate changes against contract.",
+                    "owner_role": "Head of Procurement",
+                    "suggested_timeline_days": 7,
+                    "priority": "High"
+                },
+                {
+                    "action": "Place temporary freeze on discretionary volume increases to this vendor until audit clears.",
+                    "owner_role": "AP Manager",
+                    "suggested_timeline_days": 3,
+                    "priority": "Medium"
+                }
+            ]
+        },
+        {
+            "playbook_id": "duplicate_payment_exact",
+            "trigger": {
+                "rule_id": "DUPLICATEPAYMENTEXACT",
+                "domain": "payments",
+                "driver_dimension": "payment"
+            },
+            "impact_category": "Cash Optimization",
+            "summary": "Exact duplicate payment detected for the same vendor and amount.",
+            "recommended_actions": [
+                {
+                    "action": "Halt matching payment execution immediately and verify against original invoice.",
+                    "owner_role": "AP Manager",
+                    "suggested_timeline_days": 1,
+                    "priority": "High"
+                },
+                {
+                    "action": "Contact vendor to initiate refund process if transaction has already cleared.",
+                    "owner_role": "AP Clerk",
+                    "suggested_timeline_days": 2,
+                    "priority": "High"
+                }
+            ]
+        },
+        {
+            "playbook_id": "ar_aging_spike",
+            "trigger": {
+                "rule_id": "ARAGINGSPIKE",
+                "domain": "ar",
+                "driver_dimension": "customer"
+            },
+            "impact_category": "Cash Optimization",
+            "summary": "Accounts Receivable aging spiked significantly for key accounts.",
+            "recommended_actions": [
+                {
+                    "action": "Initiate automated collections escalation for past-due invoices.",
+                    "owner_role": "AR Manager",
+                    "suggested_timeline_days": 2,
+                    "priority": "High"
+                },
+                {
+                    "action": "Review credit terms for consistently delayed accounts and adjust limits accordingly.",
+                    "owner_role": "Director of Finance",
+                    "suggested_timeline_days": 14,
+                    "priority": "Medium"
+                }
+            ]
+        }
+    ],
+    "default_playbook": {
+        "playbook_id": "generic_anomaly_review",
+        "impact_category": "Risk Mitigation",
+        "summary": "Unclassified anomaly detected outside standard operating baselines.",
+        "recommended_actions": [
+            {
+                "action": "Conduct manual review of anomaly context and underlying transaction schedules.",
+                "owner_role": "Financial Analyst",
+                "suggested_timeline_days": 3,
+                "priority": "Medium"
+            }
+        ]
+    }
+}

@@ -1,0 +1,8 @@
+company_id,period,counterparty_type,counterparty_id,metric_key,amount,has_history
+CLOUDCO,2023-12,customer,CUST-OLD,counterpartyactivity,12000,True
+CLOUDCO,2024-01,customer,CUST-OLD,counterpartyactivity,13000,True
+CLOUDCO,2024-01,customer,CUST-NEW,counterpartyactivity,1500,False
+CLOUDCO,2024-02,customer,CUST-DORMANT,counterpartyactivity,1300,False
+CLOUDCO,2024-04,vendor,NEWVEND,counterpartyactivity,20000,False
+CLOUDCO,2023-04,vendor,ACME,counterpartyactivity,30000,False
+CLOUDCO,2024-04,customer,CHURNCO,counterpartyactivity,8500,False

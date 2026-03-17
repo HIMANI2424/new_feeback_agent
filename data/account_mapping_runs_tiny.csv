@@ -1,0 +1,5 @@
+company_id,run_id,source_system,source_account,target_account
+CLOUDCO,RUN-1,ERP,7000-Marketing,7000-Marketing-Exp
+CLOUDCO,RUN-2,ERP,7000-Marketing,7005-Other-Exp
+CLOUDCO,RUN-1,ERP,7100-Travel,7100-Travel-Exp
+CLOUDCO,RUN-2,ERP,7100-Travel,7100-Travel-Exp
